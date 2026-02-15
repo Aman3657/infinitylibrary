@@ -1,0 +1,104 @@
+:root {
+  /* Premium White & Dark Red Theme */
+  --primary-color: #ffffff;
+  /* Main Background */
+  --secondary-color: #f8fafc;
+  /* Section Background (Light Gray) */
+  --accent-color: #7f1d1d;
+  /* Dark Red (Premium) */
+  --highlight-color: #991b1b;
+  /* Slightly lighter red for hovers */
+  --text-light: #0f172a;
+  /* Main Text Color (Dark Slate) - Kept variable name to minimize refactor */
+  --text-gray: #475569;
+  /* Muted Text */
+  --white-text: #ffffff;
+  /* For text on dark red backgrounds */
+
+  --font-heading: 'Inter', sans-serif;
+  --font-body: 'Roboto', sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--primary-color);
+  color: var(--text-light);
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-heading);
+  color: var(--text-light);
+  font-weight: 700;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+  transition: color 0.3s ease;
+}
+
+ul {
+  list-style: none;
+}
+
+/* Utilities */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+.btn {
+  display: inline-block;
+  padding: 0.75rem 1.5rem;
+  border-radius: 0.5rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border: none;
+}
+
+.btn-primary {
+  background-color: var(--accent-color);
+  color: var(--white-text);
+  box-shadow: 0 4px 6px -1px rgba(127, 29, 29, 0.5);
+}
+
+.btn-primary:hover {
+  background-color: var(--highlight-color);
+  transform: translateY(-2px);
+  box-shadow: 0 10px 15px -3px rgba(127, 29, 29, 0.5);
+}
+
+.section-title {
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 3rem;
+  font-weight: 800;
+  position: relative;
+  color: var(--accent-color);
+  letter-spacing: -0.025em;
+}
+
+.section-title::after {
+  content: '';
+  display: block;
+  width: 80px;
+  height: 4px;
+  background-color: var(--accent-color);
+  margin: 1rem auto 0;
+  border-radius: 2px;
+}

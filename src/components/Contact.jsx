@@ -25,13 +25,14 @@ const Contact = () => {
             {/* Embed Google Map Placeholder */}
             {/* In a real scenario, use actual Google Maps Embed API */}
             <iframe
-              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d11198.24376378942!2d79.117!3d29.395!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390a78788a8208f3%3A0xe67b840000000000!2sRamnagar%2C%20Uttarakhand!5e0!3m2!1sen!2sin!4v1620000000000!5m2!1sen!2sin"
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3606.565897258074!2d83.0278!3d25.2800!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x398e31ba18e762a1%3A0xc06886e3095360c7!2sRamnagar%2C%20Varanasi%2C%20Uttar%20Pradesh!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin"
               width="100%"
-              height="250"
-              style={{ border: 0, borderRadius: '0.5rem' }}
+              height="300"
+              style={{ border: 0, borderRadius: '0.5rem', filter: 'grayscale(0%)' }}
               allowFullScreen=""
               loading="lazy"
-              title="Ramnagar Location"
+              referrerPolicy="no-referrer-when-downgrade"
+              title="Ramnagar Library Location"
             ></iframe>
           </div>
         </div>
